@@ -24,13 +24,13 @@ export default function SongSlide() {
       <div className="bar top" />
 
       <div className="song-left">
-        <img
+        {/* <img
           className="cover"
           src={`https://img.youtube.com/vi/${SONG.youtubeId}/hqdefault.jpg`}
           alt="cover"
-        />
-        <h3>{SONG.title}</h3>
-        <p>{SONG.artist}</p>
+        /> */}
+        {/* <h3>{SONG.title}</h3>
+        <p>{SONG.artist}</p> */}
         <div ref={playerBox} className="player-box" />
       </div>
 
