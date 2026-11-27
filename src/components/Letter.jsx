@@ -4,6 +4,7 @@ const paragraphs = [
   "happy monthsary, my baby! i just wanted to say that i'm very sorry for how difficult it has been to be with me these past few days, but i'm really glad that despite everything, you are still choosing to stay. i am truly grateful for how patient you are with me, even when i unintentionally hurt you. despite that, you still choose to understand where i'm coming from, and that really means so much more to me than i can put into words.",
   "i promise you that i will do better and be better because i never want to see my baby cry again, especially because of me. please stay with me forever, my hubby, okay? i love you so much more than words could ever express, and i am more than willing to share a lifetime with you, my baby boy.",
   "I LOVE YOU SO MUCH! happy first monthsary, my baby blue!",
+  "- love, wifey"
 ];
 
 export default function Letter() {
